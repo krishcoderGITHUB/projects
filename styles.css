@@ -1,0 +1,497 @@
+/* Shubham Weds Pallavi | Wedding Invitation: the styles this page uses, from every stylesheet it loads, in order. Copied with Sitepeel (sitepeel.dev). */
+
+:root {
+  --wine: #742b3c;
+  --dark: #431e29;
+  --gold: #ad8243;
+  --ivory: #fff9ed;
+  --paper: #f8edd7;
+  --muted: #715a4d;
+  --green: #4e6955;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-
+}
+body {
+  margin: 0px;
+  background: rgb(239, 229, 213);
+  color: var(--dark);
+  font-family: Georgia, "Times New Roman", serif;
+}
+button, a {
+  -webkit-tap-highlight-color: transparent;
+}
+button {
+  font: inherit;
+  cursor: pointer;
+}
+a {
+  color: inherit;
+}
+button:focus-visible, a:focus-visible {
+  outline: 3px solid rgb(210, 165, 83);
+  outline-offset: 4px;
+}
+.shell {
+  max-width: 560px;
+  min-height: 100vh;
+  margin: auto;
+  background: var(--ivory);
+  box-shadow: rgba(108, 56, 37, 0.12) 0px 0px 60px;
+  position: relative;
+  overflow: hidden;
+}
+.cover {
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 25px;
+  position: relative;
+  isolation: isolate;
+  background: var(--wine);
+  color: rgb(255, 243, 208);
+}
+.cover::before, .cover::after {
+  content: "";
+  position: absolute;
+  inset: 14px;
+  border: 1px solid rgb(205, 167, 101);
+  pointer-events: none;
+  z-index: -1;
+}
+.cover::after {
+  inset: 21px;
+  border: 1px solid rgba(205, 167, 101, 0.333);
+}
+.cover .top {
+  position: absolute;
+  top: 44px;
+  left: 20px;
+  right: 20px;
+}
+.cover .bottom {
+  position: absolute;
+  bottom: 32px;
+  left: 20px;
+  right: 20px;
+  color: rgb(241, 216, 164);
+  letter-spacing: 3px;
+  font-size: 12px;
+}
+.eyebrow {
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+.cover-inner {
+  width: 100%;
+  max-width: 425px;
+  padding: 75px 10px;
+  position: relative;
+}
+.ornament {
+  font-size: 24px;
+  color: var(--gold);
+  letter-spacing: 9px;
+  margin: 15px 0px;
+}
+.cover .ornament {
+  color: rgb(228, 197, 130);
+}
+.medallion {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  border: 1px solid rgb(227, 189, 118);
+  border-radius: 50%;
+  width: 144px;
+  height: 144px;
+  margin: 12px auto 28px;
+  box-shadow: rgba(168, 91, 97, 0.23) 0px 0px 0px 7px, rgba(205, 167, 101, 0.467) 0px 0px 0px 8px;
+  background: radial-gradient(circle, rgb(163, 68, 83) 0px, rgb(118, 43, 60) 67%);
+  font-size: 50px;
+  letter-spacing: -4px;
+  padding-right: 4px;
+  color: rgb(255, 221, 160);
+  font-style: italic;
+}
+.medallion span {
+  font-size: 34px;
+  letter-spacing: -3px;
+  vertical-align: middle;
+  color: rgb(222, 194, 155);
+}
+.cover h1 {
+  font-size: clamp(40px, 10vw, 58px);
+  font-weight: 400;
+  line-height: 1.05;
+  margin: 0px;
+}
+.cover h1 i {
+  font-size: 29px;
+  color: rgb(234, 204, 145);
+  display: block;
+  margin: 10px 0px;
+}
+.cover .year {
+  font-size: 16px;
+  letter-spacing: 3px;
+  color: rgb(243, 213, 164);
+  margin: 22px 0px 32px;
+}
+.btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  min-height: 48px;
+  border-radius: 5px;
+  border: 1px solid var(--wine);
+  background: var(--wine);
+  color: rgb(255, 248, 233);
+  text-decoration: none;
+  padding: 14px 22px;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 0.6px;
+}
+.cover .btn {
+  color: var(--dark);
+  background: rgb(248, 227, 178);
+  border-color: rgb(248, 227, 178);
+  box-shadow: rgba(32, 16, 9, 0.267) 0px 6px 25px;
+}
+[hidden] {
+  display: none !important;
+}
+.hero {
+  min-height: min(920px, 100svh);
+  padding: 80px 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  isolation: isolate;
+  background: url("assets/images/invitation.webp") center center / 100% 100% no-repeat rgb(255, 247, 233);
+}
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 16px;
+  border: 1px solid rgba(187, 152, 84, 0.36);
+  z-index: -1;
+  pointer-events: none;
+}
+.hero-content {
+  max-width: 370px;
+  width: 100%;
+  padding: 24px 0px;
+}
+.blessing {
+  font-size: 20px;
+  color: var(--wine);
+  margin: 0px 0px 16px;
+}
+.hero .lead {
+  font-size: 17px;
+  line-height: 1.6;
+  max-width: 290px;
+  margin: 10px auto 21px;
+  color: var(--muted);
+}
+.hero h1 {
+  font-size: clamp(46px, 12vw, 68px);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -2px;
+  margin: 12px 0px 20px;
+  color: var(--wine);
+}
+.hero h1 i {
+  font-size: 26px;
+  display: block;
+  font-weight: normal;
+  margin: 10px 0px;
+  color: var(--gold);
+  letter-spacing: 0px;
+}
+.date {
+  display: inline-block;
+  border-block: 1px solid rgb(201, 173, 121);
+  padding: 11px 18px;
+  font-size: 18px;
+  letter-spacing: 2px;
+  margin: 0px 0px 16px;
+  color: var(--dark);
+}
+.city {
+  font-size: 14px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.scroll {
+  display: block;
+  margin: 22px auto 0px;
+  font-size: 12px;
+  color: var(--wine);
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  letter-spacing: 1px;
+}
+.section {
+  padding: 54px 25px;
+  text-align: center;
+}
+.section h2 {
+  font-size: 34px;
+  font-weight: 400;
+  line-height: 1.15;
+  margin: 10px 0px;
+  color: var(--wine);
+}
+.section .intro {
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 10px auto 27px;
+  max-width: 340px;
+}
+.divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgb(188, 152, 89), transparent);
+  width: 70%;
+  margin: 16px auto 28px;
+  position: relative;
+}
+.divider::after {
+  content: "✦";
+  background: var(--ivory);
+  color: var(--gold);
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  padding: 0px 10px;
+}
+.event {
+  position: relative;
+  border: 1px solid rgb(214, 189, 139);
+  background: rgb(255, 253, 245);
+  border-radius: 85px 85px 12px 12px;
+  padding: 28px 20px 26px;
+  margin: 24px auto;
+  max-width: 385px;
+  box-shadow: rgba(91, 50, 17, 0.03) 0px 9px 22px;
+  overflow: hidden;
+}
+.event::before {
+  content: "";
+  position: absolute;
+  inset: 7px;
+  border: 1px solid rgb(219, 201, 164);
+  border-radius: 78px 78px 7px 7px;
+  pointer-events: none;
+}
+.event.haldi {
+  background: rgb(255, 241, 189);
+  border-color: rgb(219, 182, 79);
+}
+.event.wedding {
+  background: rgb(252, 232, 229);
+  border-color: rgb(190, 135, 134);
+}
+.event-icon {
+  margin: auto;
+  font-size: 35px;
+  line-height: 1.2;
+}
+.event h3 {
+  font-weight: 400;
+  font-size: 29px;
+  margin: 14px 0px 10px;
+  color: var(--wine);
+}
+.event .event-date {
+  font-size: 15px;
+  letter-spacing: 1px;
+  color: var(--dark);
+  font-weight: bold;
+}
+.event .event-time {
+  font-size: 25px;
+  color: var(--wine);
+  margin-top: 4px;
+}
+.event .calendar {
+  display: inline-block;
+  border-width: 0px 0px 1px;
+  border-style: none none solid;
+  border-color: currentcolor currentcolor rgb(170, 128, 83);
+  font-size: 13px;
+  text-decoration: none;
+  margin-top: 12px;
+  background: none;
+  color: var(--wine);
+  padding: 3px;
+  font-family: Arial, sans-serif;
+}
+.venue {
+  background: var(--wine);
+  color: rgb(255, 246, 220);
+  position: relative;
+}
+.venue h2 {
+  color: rgb(246, 223, 171);
+}
+.venue .eyebrow, .venue .intro {
+  color: rgb(232, 202, 161);
+}
+.venue .divider::after {
+  background: var(--wine);
+}
+.venue-name {
+  font-size: 29px;
+  margin: 16px 0px;
+}
+.address {
+  font-size: 18px;
+  line-height: 1.8;
+  color: rgb(255, 246, 220);
+  margin: 0px 0px 25px;
+}
+.venue .btn {
+  background: rgb(247, 228, 184);
+  border-color: rgb(247, 228, 184);
+  color: var(--dark);
+}
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+}
+.actions .btn {
+  width: min(100%, 330px);
+}
+.outline {
+  border: 1px solid var(--wine);
+  background: none;
+  color: var(--wine);
+}
+.footer {
+  border-top: 1px solid rgb(227, 208, 172);
+  background: rgb(248, 237, 215);
+  text-align: center;
+  padding: 45px 24px 35px;
+}
+.footer h2 {
+  font-weight: 400;
+  font-size: 32px;
+  margin: 10px 0px;
+  color: var(--wine);
+}
+.footer p {
+  color: var(--muted);
+  line-height: 1.6;
+}
+.footer .eyebrow {
+  color: var(--wine);
+}
+.toast {
+  font: 14px Arial, sans-serif;
+  margin-top: 10px;
+  color: var(--green);
+  min-height: 18px;
+}
+@media (max-width: 400px) {
+  .hero {
+    padding: 66px 46px;
+  }
+  .hero .lead {
+    font-size: 16px;
+  }
+  .hero h1 {
+    font-size: clamp(40px, 12vw, 51px);
+  }
+  .section {
+    padding: 46px 19px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: auto ease 0s 1 normal none running none !important;
+    scroll-
+  }
+}
+.countdown {
+  padding: 24px 20px;
+  background: rgb(248, 237, 215);
+  text-align: center;
+  border-block: 1px solid rgb(218, 198, 159);
+}
+.countdown .eyebrow {
+  color: var(--wine);
+}
+.count-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin: 15px auto 0px;
+  max-width: 390px;
+  gap: 6px;
+}
+.count-grid strong {
+  display: block;
+  font-size: 28px;
+  font-weight: 400;
+  color: var(--wine);
+  font-variant-numeric: tabular-nums;
+}
+.count-grid span {
+  font: 10px Arial, sans-serif;
+  letter-spacing: 1px;
+  color: var(--muted);
+}
+.music-toggle {
+  position: fixed;
+  z-index: 10;
+  bottom: max(18px,env(safe-area-inset-bottom));
+  right: max(16px, -264px + 50vw);
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  background: rgb(255, 248, 232);
+  color: var(--wine);
+  border: 1px solid rgb(214, 189, 139);
+  border-radius: 24px;
+  padding: 9px 14px;
+  box-shadow: rgba(67, 30, 41, 0.19) 0px 4px 18px;
+  font: 600 13px Arial, sans-serif;
+}
+.music-toggle .note {
+  font-size: 19px;
+  line-height: 1;
+}
+.music-toggle[aria-pressed="false"] .note {
+  opacity: 0.65;
+}
+.music-toggle:focus-visible {
+  outline: 3px solid rgb(173, 130, 67);
+  outline-offset: 3px;
+}
+@media (max-width: 360px) {
+  .music-toggle {
+    padding: 9px 11px;
+    right: 9px;
+  }
+}
